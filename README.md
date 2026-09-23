@@ -7,7 +7,7 @@
 
 - 🧠 **The more steps have been taken, the farther the starting point is.**
 
-- 💬 I speak English, Ukrainian, and Russian, you'll know more about me at the job interview.
+- 💬 I speak English, Ukrainian, Russian, and actively learning German. You'll know more about me at the job interview.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
