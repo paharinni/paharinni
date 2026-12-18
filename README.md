@@ -1,7 +1,7 @@
 <h1 align="center">💻 Serhii Pakharenko 💻</h1>
 <h3 align="center">ASP.NET Core Web Software Engineer | AI Software Engineer | Open to new opportunities</h3>
 
-- 🌱 I’m currently learning **ASP.NET Core**
+- 🌱 I’m currently learning **AI agents and their workflows**
 
 - 📫 How to reach me **pakharenkobusiness@gmail.com**
 
