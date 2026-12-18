@@ -1,5 +1,5 @@
 <h1 align="center">💻 Serhii Pakharenko 💻</h1>
-<h3 align="center">A skillful Full Stack .NET Software Engineer</h3>
+<h3 align="center">ASP.NET Core Web Software Engineer | AI Software Engineer | Open to new opportunities</h3>
 
 - 🌱 I’m currently learning **ASP.NET Core**
 
